@@ -4,9 +4,8 @@
 
 **From Beginner to Intermediate Attacks**
 
-This repository contains the **Active Directory lab resources and screenshots** for the walkthrough published on Medium:
+This repository contains the **Active Directory lab resources and screenshots** for the walkthrough published on Medium:👉 [Medium Article](https://medium.com/@nashra432/active-directory-lab-and-attacks-from-beginner-to-intermediate-d3234deb7c2d)
 
-👉 https://medium.com/@nashra432/active-directory-lab-and-attacks-from-beginner-to-intermediate-d3234deb7c2d 
 
 ---
 
@@ -26,7 +25,8 @@ My lab consists of the following machines:
 | **Windows 11 (x2)** | User workstations |
 | **Kali Linux** | Attacker machine |
 
-Full details, tools used, and setup steps are documented in the Medium article. 👉 https://medium.com/@nashra432/active-directory-lab-and-attacks-from-beginner-to-intermediate-d3234deb7c2d 
+Full details, tools used, and setup steps are documented in the Medium article : 👉 [Medium Article](https://medium.com/@nashra432/active-directory-lab-and-attacks-from-beginner-to-intermediate-d3234deb7c2d)
+
 
 ---
 
@@ -40,7 +40,8 @@ These tools are used in the lab to perform attacks:
 - `CrackMapExec` — AD enumeration & exploitation  
 - `John the Ripper` — hash cracking  
 
-More tools and links are provided in the write-up : 👉 https://medium.com/@nashra432/active-directory-lab-and-attacks-from-beginner-to-intermediate-d3234deb7c2d 
+More tools and links are provided in the write-up : 👉 [Medium Article](https://medium.com/@nashra432/active-directory-lab-and-attacks-from-beginner-to-intermediate-d3234deb7c2d)
+
 
 ---
 
